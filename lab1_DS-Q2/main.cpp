@@ -1,5 +1,37 @@
 #include <iostream>
 using namespace std;
+class vector {
+    int* vec;
+    int size;
+    int count;
+public:
+    vector() {
+        size =1;
+        vec = new int[size];
+        count =0;
+    }
+    vector(int n) {
+        size = n;
+        vec = new int[size];
+        count =0;
+    }
+    void resize() {
+        size *= 2;
+        int *newArr = new int[size];
+        for (int i =0 ; i< count ; i++) {
+            newArr[i] = vec[i];
+        }
+        delete[] vec;
+        vec = newArr;
+    }
+    bool full() {
+        if (count == size)
+            resize();
+    }
+    void push_back(int data) {
+        if ()
+    }
+};
 int main() {
 
 // 2- Implement Your Own Vector Class in C++
